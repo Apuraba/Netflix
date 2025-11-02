@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <img src="images/logo.svg" class="logo" alt="Netflix Logo">
+    <ul class="nav-links">
+      <li>Home</li>
+      <li>TV Shows</li>
+      <li>Movies</li>
+      <li>New & Popular</li>
+      <li>My List</li>
+    </ul>
+    <img src="images/user.png" class="user" alt="User Icon">
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <img src="images/featured.jpg" alt="Featured Movie" class="featured">
+    <div class="hero-text">
+      <h1>Stranger Things</h1>
+      <p>When a young boy vanishes, a small town uncovers a mystery involving secret experiments and supernatural forces.</p>
+      <button class="btn play">▶ Play</button>
+      <button class="btn info">ℹ More Info</button>
+    </div>
+  </div>
+
+  <!-- Movie Rows -->
+  <div class="movies-section">
+    <h2>Popular on Netflix</h2>
+    <div class="movie-row" id="row1">
+      <!-- Movies added via JS -->
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
